@@ -1,2 +1,6 @@
 # DeepVision
-A lightweight deep learning and CNN framework built from scratch in Python and C++. Implements custom tensor operations, manual backpropagation, autograd, and optimizers for computer vision without relying on PyTorch or TensorFlow.
+
+**A lightweight deep learning framework and computer vision engine engineered from scratch.**
+
+DeepVision implements core neural network primitives—including multidimensional tensors, 2D convolutions, pooling layers, backpropagation, automatic differentiation, and gradient-based optimizers (SGD, Momentum, Adam)—using Python and C++, validated on image classification benchmarks like MNIST, Fashion-MNIST, and CIFAR-10.
+
